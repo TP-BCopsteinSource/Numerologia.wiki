@@ -6,9 +6,10 @@ O objetivo do projeto é desenvolver um pequeno sistema de cálculo de numerolog
 * Para fazer isso somam-se os números equivalentes as letras. Se o resultado for maior que 1 dígito somam-se os dígitos do resultado e assim sucessivamente até que se obtenha apenas um dígito. O dígito resultante é então mapeado em um significado
 * Os significados dos dígitos, bem como a tabela usada para a codificação das letras podem variar conforme a cultura. Neste projeto iremos usar os significados e a tabela empregados na Cabalah. 
 * Veja um exemplo em: [Dimension 11:11](http://dimension1111.com/numerology-how-to-calculate.html)
+
 *Significado dos números: 
-** 1: individualidade, independência, aventura, iniciativa, originalidade 
-** 2: diplomacia, mediação, cuidado, sensibilidade, cooperação 
+** 1: individualidade, independência, aventura, iniciativa, originalidade
+** 2: diplomacia, mediação, cuidado, sensibilidade, cooperação
 ** 3: entusiasmo, inspiração, imaginação, otimismo, criatividade
 ** 4: concentração, gerenciamento, dedicação, eficiência, organização
 ** 5: invenção, variedade, aventura, flexibilidade, mudança
