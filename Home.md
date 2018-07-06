@@ -8,17 +8,17 @@ O objetivo do projeto é desenvolver um pequeno sistema de cálculo de numerolog
 * Veja um exemplo em: [Dimension 11:11](http://dimension1111.com/numerology-how-to-calculate.html)
 
 *Significado dos números: 
-** 1: individualidade, independência, aventura, iniciativa, originalidade
-** 2: diplomacia, mediação, cuidado, sensibilidade, cooperação
-** 3: entusiasmo, inspiração, imaginação, otimismo, criatividade
-** 4: concentração, gerenciamento, dedicação, eficiência, organização
-** 5: invenção, variedade, aventura, flexibilidade, mudança
-** 6: beleza, domesticidade, saúde, paixão, confiabilidade, caseiro
-** 7: pesquisa, compreensão, intuição,investigação, solicitude
-** 8: força. capacidade, eficiência, habilidades, trabalho duro, determinação
-** 9: imaginação, intuição, generosidade, devoção, dedicação
-** 11 (número mestre): consciência, criatividade, sonhos, inspiração, intensidade
-** 22 (número mestre): conquistador, ingenuidade, muita energia, inovação, idealismo
+* 1: individualidade, independência, aventura, iniciativa, originalidade
+* 2: diplomacia, mediação, cuidado, sensibilidade, cooperação
+* 3: entusiasmo, inspiração, imaginação, otimismo, criatividade
+* 4: concentração, gerenciamento, dedicação, eficiência, organização
+* 5: invenção, variedade, aventura, flexibilidade, mudança
+* 6: beleza, domesticidade, saúde, paixão, confiabilidade, caseiro
+* 7: pesquisa, compreensão, intuição,investigação, solicitude
+* 8: força. capacidade, eficiência, habilidades, trabalho duro, determinação
+* 9: imaginação, intuição, generosidade, devoção, dedicação
+* 11 (número mestre): consciência, criatividade, sonhos, inspiração, intensidade
+* 22 (número mestre): conquistador, ingenuidade, muita energia, inovação, idealismo
 
 
 
